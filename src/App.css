@@ -1,0 +1,22 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #f093a9;
+}
+
+
+@font-face {
+	font-family: "Roboto";
+	src : url("/fonts/Roboto_Condensed-Black.ttf");
+	font-weight: 400;
+}
+
+
+
+@font-face{
+	font-family : "Roboto";
+	src : url("/fonts/Roboto_Condensed-Light.ttf");
+	font-weight : 100;
+}
+
+
